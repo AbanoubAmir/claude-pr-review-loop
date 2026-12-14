@@ -1,0 +1,4 @@
+{"count":2,"value":[
+ {"id":7,"isDeleted":false,"threadContext":null,"comments":[{"id":1,"content":"Policy check passed","commentType":"system","publishedDate":"2026-01-01T10:00:00Z","author":{"displayName":"Build Service"}}]},
+ {"id":8,"isDeleted":false,"threadContext":{"filePath":"/src/payments/client.ts","rightFileStart":{"line":42}},"comments":[{"id":1,"content":"@review-bot is this retry safe for POST?","commentType":"text","publishedDate":"2026-01-01T11:00:00Z","author":{"displayName":"Dana Developer"}},{"id":2,"content":"deleted","isDeleted":true,"commentType":"text","publishedDate":"2026-01-01T11:05:00Z","author":{"displayName":"Dana Developer"}}]}
+]}

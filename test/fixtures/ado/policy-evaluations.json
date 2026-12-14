@@ -1,0 +1,6 @@
+{"count":4,"value":[
+ {"status":"approved","configuration":{"isEnabled":true,"isBlocking":true,"type":{"displayName":"Build"}},"context":{"buildDefinitionName":"web-api-ci"}},
+ {"status":"running","configuration":{"isEnabled":true,"isBlocking":false,"type":{"displayName":"Status"}},"context":{"statusName":"code-coverage"}},
+ {"status":"queued","configuration":{"isEnabled":true,"isBlocking":true,"type":{"displayName":"Minimum number of reviewers"}}},
+ {"status":"rejected","configuration":{"isEnabled":true,"isBlocking":true,"type":{"displayName":"Work item linking"}}}
+]}

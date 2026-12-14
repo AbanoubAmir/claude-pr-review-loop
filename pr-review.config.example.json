@@ -1,0 +1,41 @@
+{
+  "provider": "azure-devops",
+  "azureDevOps": {
+    "organizationUrl": "https://dev.azure.com/your-org",
+    "project": "YourProject",
+    "patEnv": "AZURE_DEVOPS_PAT",
+    "checkPolicyTypes": ["Build", "Status"]
+  },
+  "repositories": [
+    { "name": "web-api", "localClone": "../clones/web-api", "qualityGateProjectKey": "web-api" }
+  ],
+  "review": {
+    "model": "claude-opus-5-5",
+    "promptFile": "prompts/review.md",
+    "maxCostUsdPerRun": 3.0,
+    "maxCostUsdPerReview": 1.0,
+    "maxDiffChars": 150000,
+    "timeoutSeconds": 900,
+    "rules": {
+      "reviewDrafts": false,
+      "reviewWhenChecksFail": false,
+      "skipTitlePattern": "\\[(wip|skip[ -]review|no[ -]review)\\]",
+      "maxAttemptsPerIteration": 2,
+      "requireQualityGate": true
+    }
+  },
+  "qualityGate": {
+    "type": "sonarqube",
+    "url": "https://sonarqube.example.com",
+    "tokenEnv": "SONAR_TOKEN"
+  },
+  "mentions": {
+    "handle": "@review-bot",
+    "promptFile": "prompts/mention-reply.md",
+    "ignoreAuthors": ["Review Bot"]
+  },
+  "pollIntervalSeconds": 300,
+  "stateDir": ".pr-review/state",
+  "logDir": ".pr-review/logs",
+  "draftsDir": ".pr-review/drafts"
+}

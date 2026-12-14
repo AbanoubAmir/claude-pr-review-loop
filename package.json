@@ -1,0 +1,31 @@
+{
+  "name": "claude-pr-review-loop",
+  "version": "0.1.0",
+  "description": "A small, safe pull-request review loop: waits for CI, runs a headless Claude Code review, posts one comment per push.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "pr-review-loop": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "vitest run",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "code-review",
+    "azure-devops",
+    "ai-agents"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

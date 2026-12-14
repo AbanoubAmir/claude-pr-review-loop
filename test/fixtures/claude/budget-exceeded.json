@@ -1,0 +1,1 @@
+{"type":"result","subtype":"error_max_budget_usd","is_error":true,"duration_ms":91000,"num_turns":9,"total_cost_usd":1.0312,"usage":{"input_tokens":40,"cache_creation_input_tokens":80000,"cache_read_input_tokens":240000,"output_tokens":5200},"modelUsage":{"claude-opus-5-5":{"inputTokens":40,"outputTokens":5200,"costUSD":1.0312}}}

@@ -1,0 +1,4 @@
+{"count":2,"value":[
+ {"pullRequestId":101,"title":"Add retry to payment client","description":"Retries transient failures.","isDraft":false,"sourceRefName":"refs/heads/feature/retry","targetRefName":"refs/heads/main","createdBy":{"displayName":"Dana Developer"},"lastMergeSourceCommit":{"commitId":"aaaaaaaa11111111"},"repository":{"id":"repo-guid-1","name":"web-api","project":{"id":"project-guid-1","name":"YourProject"}}},
+ {"pullRequestId":102,"title":"[WIP] Spike new cache","isDraft":true,"sourceRefName":"refs/heads/spike/cache","targetRefName":"refs/heads/main","createdBy":{"displayName":"Sam Engineer"},"lastMergeSourceCommit":{"commitId":"bbbbbbbb22222222"},"repository":{"id":"repo-guid-1","name":"web-api","project":{"id":"project-guid-1","name":"YourProject"}}}
+]}

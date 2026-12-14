@@ -1,0 +1,6 @@
+node_modules/
+dist/
+coverage/
+.env
+.pr-review/
+pr-review.config.json
